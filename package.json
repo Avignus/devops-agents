@@ -1,0 +1,24 @@
+{
+  "name": "devops-agents",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "doc": "tsx src/examples/doc-demo.ts",
+    "plan": "tsx src/examples/plan-demo.ts",
+    "build-task": "tsx src/examples/build-task-demo.ts"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.3"
+  }
+}
